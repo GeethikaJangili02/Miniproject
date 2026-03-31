@@ -1,0 +1,10 @@
+<suite name="Automation Suite">
+
+    <test name="Pepperfry Test">
+        <parameter name="browser" value="chrome"/>tff
+        <classes>
+            <class name="tests.PepperfryTest"/>
+        </classes>
+    </test>
+
+</suite>
